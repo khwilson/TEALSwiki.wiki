@@ -4,5 +4,6 @@
   - [[Classroom Teacher Checklist]]
   - [[School CTO Checklist]]
   - [[School Administrator Checklist]]
-* [[Conferencing Software]]
 * [[What do TAs do]]
+* [[Conferencing Software]]
+* [[Potentially Helpful Hints]]
