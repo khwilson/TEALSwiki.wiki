@@ -6,6 +6,6 @@
   - [[School Administrator Checklist]]
 * [[What do TAs do]]
 * [[Conferencing Software]]
-* General Advice
+* [[General Advice]]
   - [[Helpful Practices]]
   - [[When the Internet Breaks]]
