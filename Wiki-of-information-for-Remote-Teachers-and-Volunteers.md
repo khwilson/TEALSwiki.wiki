@@ -1,0 +1,1 @@
+Welcome to the TEALS Remote Wiki. This wiki is meant to provide information specifically for remote classrooms and their schools and volunteers.
