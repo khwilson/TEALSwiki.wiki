@@ -1,6 +1,3 @@
-Checklists
-----------
-
 This page has links to checklists for everyone involved in the TEALS
 remote teaching experience.
 
