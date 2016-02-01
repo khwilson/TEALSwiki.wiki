@@ -1,5 +1,5 @@
 * [[Checklists]]
-  - [[Volunteer Checklists]]
-  - [[Classroom Teacher Checklists]]
+  - [[Volunteer Checklist]]
+  - [[Classroom Teacher Checklist]]
   - [[School CTO Checklist]]
-  - [[School Administrator Checklists]]
+  - [[School Administrator Checklist]]
