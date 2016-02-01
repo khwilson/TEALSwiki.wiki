@@ -15,4 +15,4 @@ We recommend trying two of the following five solutions for teleconferencing wit
 
 This setup presupposes that you're using [Canvas](https://www.canvaslms.com/) as your LMS. If so, then there is a built in `Conferences` feature. You can find it in your course's dashboard in the left hand menu:
 
-![Conferences](https://raw.github.com/khwilson/TEALSwiki/img/conferences.png)
+![Conferences](https://raw.githubusercontent.com/khwilson/TEALSwiki/master/img/conferences.png)
